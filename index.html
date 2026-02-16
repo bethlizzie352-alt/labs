@@ -7,16 +7,16 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>    
-    <body>
+<body>
     <!-- Header & Navigation -->
     <header>
         <div class="header-container">
            <a href="#" class="logo">
-    <div class="logo-icon">
-        <img src="images/logo.png" alt="University Emblem">
-    </div>
-    <div class="logo-text">Kenyatta University <span>Computer Labs</span></div>
-</a>
+                <div class="logo-icon">
+                    <img src="images/logo.png" alt="University Emblem" >
+                </div>
+                <div class="logo-text">Kenyatta University <span>Computer Labs</span></div>
+            </a>
             <button class="mobile-menu-btn" id="mobile-menu-btn">
                 <i class="fas fa-bars"></i>
             </button>
@@ -40,14 +40,33 @@
             <a href="#booking" class="cta-button">Book a Lab</a>
             <a href="#labs" class="cta-button secondary">Explore Facilities</a>
         </div>
+        
+      
         <div class="hero-carousel">
-            <image src="images/lab3.jpeg "class="carousel-slide active">
-            <image src="images/lab4.jpeg "class="carousel-slide ">
-            <image src="images/lab5.jpeg "class="carousel-slide ">
-            <button class="carousel-btn prev" onclick="changeSlide(-1)">&#10094;</button>
-            <button class="carousel-btn next" onclick="changeSlide(1)">&#10095;</button>
-</div>   
+            <div class="carousel-slide active">
+                <img src="images/lab1.jpeg" alt="Computer Lab 1">
+            </div>
+            <div class="carousel-slide">
+                <img src="images/lab2.jpeg" alt="Computer Lab 2">
+            </div>
+            <div class="carousel-slide">
+                <img src="images/lab3.jpeg" alt="Computer Lab 3">
+            </div>
             
+            <!-- Navigation Buttons -->
+            <button class="carousel-btn prev" onclick="changeSlide(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-btn next" onclick="changeSlide(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            
+            <!-- Carousel Indicators/Dots -->
+            <div class="carousel-indicators">
+                <span class="indicator active" onclick="goToSlide(0)"></span>
+                <span class="indicator" onclick="goToSlide(1)"></span>
+                <span class="indicator" onclick="goToSlide(2)"></span>
+            </div>
         </div>
     </section>
 
@@ -180,8 +199,8 @@
                         <input type="text" id="name" class="form-control" required placeholder="Enter your full name">
                     </div>
                     <div class="form-group">
-                        <label for="email"><i class="fas fa-envelope"></i> University Email</label>
-                        <input type="email" id="email" class="form-control" required placeholder="yourname@university.edu">
+                        <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                        <input type="email" id="email" class="form-control" required placeholder="johndoe@gmail.com">
                     </div>
                     <div class="form-group">
                         <label for="date"><i class="fas fa-calendar-alt"></i> Requested Date</label>
@@ -232,7 +251,7 @@
                 </div>
                 <h3>Support Hours</h3>
                 <div class="contact-info">
-                    <p> Monday-Friday: <br> 7:30 AM - 9:00 PM</p>
+                    <p> Monday-Friday: <br> 7:00 AM - 5:00 PM</p>
                     <p><i class="fas fa-exclamation-triangle" style="color: var(--secondary-color);"></i> Closed on University Holidays</p>
                 </div>
             </div>
@@ -243,14 +262,14 @@
                 </div>
                 <h3>Get in Touch</h3>
                 <div class="contact-info">
-                    <p><i class="fas fa-phone"></i> <a href="tel:+1234567890">(202) 555-0198</a></p>
-                    <p><i class="fas fa-envelope"></i> <a href="mailto:labsupport@university.edu">labsupport@university.edu</a></p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+254208703101">+254 20870 3101</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:director-ict@ku.ac.ke">director-ict@ku.ac.ke</a></p>
                     <p><i class="fas fa-tools"></i> <a href="#">Technical Support Portal</a></p>
                     <p><i class="fas fa-book"></i> <a href="#">Lab Policies & Guidelines</a></p>
                 </div>
             </div>
         </div>
     </section>
-<script src="js/script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>

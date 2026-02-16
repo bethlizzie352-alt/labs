@@ -1,4 +1,72 @@
- // Mobile Menu Toggle
+
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const indicators = document.querySelectorAll('.indicator');
+        const totalSlides = slides.length;
+        let autoRotateInterval;
+        
+        // Function to show specific slide
+        function showSlide(index) {
+            // Remove active class from all slides and indicators
+            slides.forEach(slide => slide.classList.remove('active'));
+            indicators.forEach(indicator => indicator.classList.remove('active'));
+            
+            // Handle wrap-around
+            if (index >= totalSlides) {
+                currentSlide = 0;
+            } else if (index < 0) {
+                currentSlide = totalSlides - 1;
+            } else {
+                currentSlide = index;
+            }
+            
+            // Add active class to current slide and indicator
+            slides[currentSlide].classList.add('active');
+            indicators[currentSlide].classList.add('active');
+        }
+        
+        // Function to change slide (for buttons)
+        function changeSlide(direction) {
+            showSlide(currentSlide + direction);
+            resetAutoRotate(); // Reset timer when user manually changes
+        }
+        
+        // Function to go to specific slide (for indicators)
+        function goToSlide(index) {
+            showSlide(index);
+            resetAutoRotate(); // Reset timer when user clicks indicator
+        }
+        
+        // Auto-rotate function
+        function autoRotate() {
+            showSlide(currentSlide + 1);
+        }
+        
+        // Start auto-rotation (changes every 5 seconds)
+        function startAutoRotate() {
+            autoRotateInterval = setInterval(autoRotate, 5000); // 5000ms = 5 seconds
+        }
+        
+        // Reset auto-rotation timer
+        function resetAutoRotate() {
+            clearInterval(autoRotateInterval);
+            startAutoRotate();
+        }
+        
+        // Start the carousel when page loads
+        startAutoRotate();
+        
+        // Pause on hover (optional - removes this if you don't want it)
+        const carousel = document.querySelector('.hero-carousel');
+        carousel.addEventListener('mouseenter', () => {
+            clearInterval(autoRotateInterval);
+        });
+        
+        carousel.addEventListener('mouseleave', () => {
+            startAutoRotate();
+        });
+       
+        // Mobile Menu Toggle
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const navMenu = document.getElementById('nav-menu');
         
@@ -103,42 +171,3 @@
                 }
             });
         });
-        let currentSlide = 0;
-let autoSlideInterval;
-
-function showSlide(index) {
-    const slides = document.querySelectorAll('.carousel-slide');
-    if (index >= slides.length) currentSlide = 0;
-    if (index < 0) currentSlide = slides.length - 1;
-    
-    slides.forEach(slide => slide.classList.remove('active'));
-    slides[currentSlide].classList.add('active');
-}
-
-function changeSlide(n) {
-    currentSlide += n;
-    showSlide(currentSlide);
-    resetAutoSlide();
-}
-
-function autoSlide() {
-    currentSlide++;
-    showSlide(currentSlide);
-}
-
-function resetAutoSlide() {
-    clearInterval(autoSlideInterval);
-    autoSlideInterval = setInterval(autoSlide, 4000);
-}
-
-// Start auto-slide when page loads
-resetAutoSlide();
-
-// Stop auto-slide on hover
-document.querySelector('.hero-carousel').addEventListener('mouseenter', () => {
-    clearInterval(autoSlideInterval);
-});
-
-document.querySelector('.hero-carousel').addEventListener('mouseleave', () => {
-    resetAutoSlide();
-});
