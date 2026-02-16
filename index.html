@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Kenyatta University Computer Laboratories | Academic Computing Resources</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>    
+    <body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="header-container">
+           <a href="#" class="logo">
+    <div class="logo-icon">
+        <img src="images/logo.png" alt="University Emblem">
+    </div>
+    <div class="logo-text">Kenyatta University <span>Computer Labs</span></div>
+</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#labs">Labs</a></li>
+                    <li><a href="#usage">Usage</a></li>
+                    <li><a href="#booking">Booking</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Advanced Computing Resources for Academic Excellence</h1>
+            <p>State-of-the-art computer laboratories equipped with the latest technology to support learning, research, and innovation across all disciplines.</p>
+            <a href="#booking" class="cta-button">Book a Lab</a>
+            <a href="#labs" class="cta-button secondary">Explore Facilities</a>
+        </div>
+        <div class="hero-carousel">
+            <image src="images/lab3.jpeg "class="carousel-slide active">
+            <image src="images/lab4.jpeg "class="carousel-slide ">
+            <image src="images/lab5.jpeg "class="carousel-slide ">
+            <button class="carousel-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="carousel-btn next" onclick="changeSlide(1)">&#10095;</button>
+</div>   
+            
+        </div>
+    </section>
+
+    <!-- About Labs Section -->
+    <section class="about-labs" id="labs">
+        <h2 class="section-title">Our Facilities</h2>
+        <p class="section-subtitle">Modern computer laboratories designed to support academic programs with cutting-edge hardware and specialized software environments</p>
+        
+        <div class="labs-container">
+            <div class="lab-card">
+                <div class="lab-img">
+                    <i class="fas fa-microchip"></i>
+                </div>
+                <div class="lab-content">
+                    <h3>General Computing Labs</h3>
+                    <p>Equipped with high-performance workstations for everyday academic computing needs across all disciplines.</p>
+                    <ul class="specs-list">
+                        <br>
+                        <li><i class="fas fa-desktop"></i> 50+ Workstations per lab</li>
+                        <li><i class="fas fa-microchip"></i> Intel i5/i7 Processors</li>
+                        <li><i class="fas fa-memory"></i> 8-16GB RAM Systems</li>
+                        <li><i class="fas fa-hard-drive"></i> 500GB HDD Storage</li>
+                        <li><i class="fas fa-project-diagram"></i> Windows OS</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="lab-card">
+                <div class="lab-img">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="lab-content">
+                    <h3>Specialized Development Labs</h3>
+                    <p>Dedicated environments for computer science, engineering, and advanced programming courses with specialized toolsets.</p>
+                    <ul class="specs-list">
+                        <li><i class="fas fa-laptop-code"></i> 40 High-spec Workstations</li>
+                        <li><i class="fas fa-server"></i> Dedicated Servers</li>
+                        <li><i class="fas fa-database"></i> Database Management Systems</li>
+                        <li><i class="fas fa-network-wired"></i> Network Simulation Tools</li>
+                        <li><i class="fas fa-robot"></i> AI/ML Development Kits</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="lab-card">
+                <div class="lab-img">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <div class="lab-content">
+                    <h3>Creative Media Labs</h3>
+                    <p>Powerful workstations with professional software for graphic design, video editing, animation, and digital media production.</p>
+                    <ul class="specs-list">
+                        <br>
+                        <li><i class="fas fa-palette"></i> Adobe Creative Suite</li>
+                        <li><i class="fas fa-film"></i> Video Editing Software</li>
+                        <li><i class="fas fa-music"></i> Audio Production Tools</li>
+                        <li><i class="fas fa-print"></i> Large Format Printers</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lab Usage Section -->
+    <section class="lab-usage" id="usage">
+        <h2 class="section-title">Lab Access</h2>
+        <p class="section-subtitle">Our computer laboratories are available to various university community members with specific access policies and support services</p>
+        
+        <div class="usage-container">
+            <div class="usage-card student">
+                <div class="usage-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3>Students</h3>
+                <p>All currently enrolled students have access during open lab hours with valid university ID. Priority access during scheduled classes.</p>
+            </div>
+            
+            <div class="usage-card staff">
+                <div class="usage-icon">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                </div>
+                <h3>Faculty & Staff</h3>
+                <p>Instructors can schedule labs for classes. Staff have access for academic and administrative purposes with departmental approval.</p>
+            </div>
+            
+            <div class="usage-card training">
+                <div class="usage-icon">
+                    <i class="fas fa-laptop"></i>
+                </div>
+                <h3>Training Sessions</h3>
+                <p>University departments can schedule specialized training sessions with technical support staff available upon request.</p>
+            </div>
+            
+            <div class="usage-card workshop">
+                <div class="usage-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Workshops & Events</h3>
+                <p>Labs can be reserved for academic workshops, competitions, and university-sanctioned events with advance booking.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <h2 class="section-title">Lab Booking</h2>
+        <p class="section-subtitle">Reserve a computer laboratory for your class, workshop, or special event with our streamlined booking process</p>
+        
+        <div class="booking-container">
+            <div class="booking-info">
+                <h3>Booking Process</h3>
+                <p>Our labs can be reserved by faculty members and university departments for academic purposes. Student groups may book with faculty sponsorship.</p>
+                
+                <h3 style="margin-top: 1.8rem;">How to Book:</h3>
+                <ul class="booking-steps">
+                    <li><i class="fas fa-check-circle" style="color: var(--success-color); margin-right: 8px;"></i> Submit booking request at least 5 business days in advance</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--success-color); margin-right: 8px;"></i> Include purpose, expected attendance, and technical requirements</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--success-color); margin-right: 8px;"></i> Receive confirmation email within 48 hours</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--success-color); margin-right: 8px;"></i> Technical setup completed 1 hour before scheduled time</li>
+                </ul>
+                
+                <p><strong>Note:</strong> Labs are primarily for academic use. Commercial activities require special approval and additional fees may apply.</p>
+            </div>
+            
+            <div class="booking-form">
+                <h3 style="text-align: center; margin-bottom: 1.8rem; color: var(--primary-color);">Booking Request Form</h3>
+                <form id="booking-form">
+                    <div class="form-group">
+                        <label for="name"><i class="fas fa-user"></i> Full Name</label>
+                        <input type="text" id="name" class="form-control" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><i class="fas fa-envelope"></i> University Email</label>
+                        <input type="email" id="email" class="form-control" required placeholder="yourname@university.edu">
+                    </div>
+                    <div class="form-group">
+                        <label for="date"><i class="fas fa-calendar-alt"></i> Requested Date</label>
+                        <input type="date" id="date" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="purpose"><i class="fas fa-briefcase"></i> Purpose of Booking</label>
+                        <select id="purpose" class="form-control" required>
+                            <option value="">Select purpose</option>
+                            <option value="class">Scheduled Class</option>
+                            <option value="exam">Examination</option>
+                            <option value="workshop">Workshop/Training</option>
+                            <option value="research">Research Activity</option>
+                            <option value="event">University Event</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="details"><i class="fas fa-sticky-note"></i> Additional Details</label>
+                        <textarea id="details" class="form-control" placeholder="Special requirements, software needs, expected attendance, etc."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn"><i class="fas fa-calendar-check"></i> Submit Booking Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-subtitle">Reach out to our support team for lab access issues, technical assistance, or booking inquiries</p>
+        
+        <div class="contact-container">
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3>Location</h3>
+                <div class="contact-info">
+                    <p> Technology Building <br> 101-115</p>
+                    <p> Main Campus</p>
+                    <p> City Campus</p>
+                </div>
+            </div>
+            
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3>Support Hours</h3>
+                <div class="contact-info">
+                    <p> Monday-Friday: <br> 7:30 AM - 9:00 PM</p>
+                    <p><i class="fas fa-exclamation-triangle" style="color: var(--secondary-color);"></i> Closed on University Holidays</p>
+                </div>
+            </div>
+            
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+                <h3>Get in Touch</h3>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> <a href="tel:+1234567890">(202) 555-0198</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:labsupport@university.edu">labsupport@university.edu</a></p>
+                    <p><i class="fas fa-tools"></i> <a href="#">Technical Support Portal</a></p>
+                    <p><i class="fas fa-book"></i> <a href="#">Lab Policies & Guidelines</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+<script src="js/script.js"></script>
+</body>
+</html>
